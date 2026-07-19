@@ -1,0 +1,56 @@
+{
+  "packageId": "app.web.epsilondiary.oaktree.twa",
+  "host": "oaktreethefusionschool.web.app",
+  "name": "Oaktree The Fusion School",
+  "launcherName": "Oaktree",
+  "display": "standalone",
+  "themeColor": "#1E3A8A",
+  "themeColorDark": "#000000",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#0F172A",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://oaktreethefusionschool.web.app/icons/Icon-512.png",
+  "maskableIconUrl": "https://oaktreethefusionschool.web.app/icons/Icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "c:/Projects/schoolsgo_web/app_configs/oaktree/playstore/oaktree.keystore",
+    "alias": "oaktree-key"
+  },
+  "appVersionName": "3",
+  "appVersionCode": 3,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://oaktreethefusionschool.web.app/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://oaktreethefusionschool.web.app/",
+  "minSdkVersion": 21,
+  "orientation": "portrait-primary",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "displayOverride": [
+    "tabbed",
+    "standalone",
+    "window-controls-overlay",
+    "minimal-ui"
+  ],
+  "appVersion": "3"
+}

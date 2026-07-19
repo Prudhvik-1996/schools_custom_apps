@@ -1,0 +1,25 @@
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log files
+*.log
+
+# Built apks and bundles
+*.apk
+*.apk.idsig
+*.aab
+
+# System files
+.DS_Store
+Thumbs.db

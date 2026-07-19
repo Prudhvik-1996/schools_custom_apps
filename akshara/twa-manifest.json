@@ -1,0 +1,58 @@
+{
+  "packageId": "app.web.epsilondiary.akshara.twa",
+  "host": "aksharagroupofschools.web.app",
+  "name": "Akshara Group Of Schools",
+  "launcherName": "Akshara",
+  "display": "standalone",
+  "themeColor": "#0166B4",
+  "themeColorDark": "#000000",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#F8FAFC",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://aksharagroupofschools.web.app/icons/Icon-512.png",
+  "maskableIconUrl": "https://aksharagroupofschools.web.app/icons/Icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "c:/Projects/schoolsgo_web/app_configs/akshara/playstore/akshara.keystore",
+    "alias": "akshara-key"
+  },
+  "appVersionName": "2",
+  "appVersionCode": 2,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://aksharagroupofschools.web.app/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://aksharagroupofschools.web.app/",
+  "minSdkVersion": 21,
+  "orientation": "portrait-primary",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [
+    "https://aksharagroupofschools.epsilondiary.com"
+  ],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "displayOverride": [
+    "tabbed",
+    "standalone",
+    "window-controls-overlay",
+    "minimal-ui"
+  ],
+  "appVersion": "2"
+}
