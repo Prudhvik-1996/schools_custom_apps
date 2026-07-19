@@ -17,11 +17,11 @@
   "maskableIconUrl": "https://aksharagroupofschools.web.app/icons/Icon-512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
-    "path": "c:/Projects/schoolsgo_web/app_configs/akshara/playstore/akshara.keystore",
+    "path": "/Users/prudhvikchirunomula/Documents/Projects/schoolsgo-web/app_configs/akshara/playstore/akshara.keystore",
     "alias": "akshara-key"
   },
-  "appVersionName": "2",
-  "appVersionCode": 2,
+  "appVersionName": "3",
+  "appVersionCode": 3,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://aksharagroupofschools.web.app/manifest.json",
@@ -54,5 +54,5 @@
     "window-controls-overlay",
     "minimal-ui"
   ],
-  "appVersion": "2"
+  "appVersion": "3"
 }
