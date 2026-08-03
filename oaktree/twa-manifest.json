@@ -17,11 +17,11 @@
   "maskableIconUrl": "https://oaktreethefusionschool.web.app/icons/Icon-512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
-    "path": "c:/Projects/schoolsgo_web/app_configs/oaktree/playstore/oaktree.keystore",
+    "path": "/Users/prudhvikchirunomula/Documents/Projects/schoolsgo-web/app_configs/oaktree/playstore/oaktree.keystore",
     "alias": "oaktree-key"
   },
-  "appVersionName": "3",
-  "appVersionCode": 3,
+  "appVersionName": "4",
+  "appVersionCode": 4,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://oaktreethefusionschool.web.app/manifest.json",
@@ -52,5 +52,5 @@
     "window-controls-overlay",
     "minimal-ui"
   ],
-  "appVersion": "3"
+  "appVersion": "4"
 }

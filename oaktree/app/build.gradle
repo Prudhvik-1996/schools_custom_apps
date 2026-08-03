@@ -56,9 +56,9 @@ android {
     defaultConfig {
         applicationId "app.web.epsilondiary.oaktree.twa"
         minSdkVersion 21
-        targetSdkVersion 35
-        versionCode 3
-        versionName "3"
+        targetSdkVersion 36
+        versionCode 4
+        versionName "4"
 
         // The name for the application
         resValue "string", "appName", twaManifest.name
@@ -150,9 +150,18 @@ android {
 
         
     }
+    signingConfigs {
+        release {
+            storeFile file('/Users/prudhvikchirunomula/Documents/Projects/schoolsgo-web/app_configs/oaktree/playstore/oaktree.keystore')
+            storePassword 'epsilon'
+            keyAlias 'oaktree-key'
+            keyPassword 'epsilon'
+        }
+    }
     buildTypes {
         release {
             minifyEnabled true
+            signingConfig signingConfigs.release
         }
     }
     compileOptions {
