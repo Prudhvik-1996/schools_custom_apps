@@ -1,0 +1,58 @@
+{
+  "packageId": "app.web.epsilondiary.twa",
+  "host": "epsilondiary.web.app",
+  "name": "Epsilon Diary",
+  "launcherName": "Epsilon Diary",
+  "display": "standalone",
+  "themeColor": "#0175C2",
+  "themeColorDark": "#000000",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#F2F2F2",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://epsilondiary.web.app/icons/Icon-512.png",
+  "maskableIconUrl": "https://epsilondiary.web.app/icons/Icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "/Users/prudhvikchirunomula/Documents/Projects/schoolsgo-web/playstore_content/signing.keystore",
+    "alias": "my-key-alias"
+  },
+  "appVersionName": "2.0.0",
+  "appVersionCode": 5,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://epsilondiary.web.app/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://epsilondiary.web.app/",
+  "minSdkVersion": 21,
+  "orientation": "portrait-primary",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [
+    "https://epsilondiary.com"
+  ],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "displayOverride": [
+    "tabbed",
+    "standalone",
+    "window-controls-overlay",
+    "minimal-ui"
+  ],
+  "appVersion": "5"
+}
