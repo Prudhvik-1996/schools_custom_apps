@@ -15,7 +15,7 @@ cp app/build/outputs/bundle/release/app-release.aab app-release-bundle.aab
 ```
 
 ### Signing Credentials
-* **Keystore Path**: `~/Documents/Projects/schoolsgo-web/playstore_content/signing.keystore`
+* **Keystore Path**: `~/Documents/Projects/schoolsgo-web/app_configs/epsilondiary/playstore/epsilondiary.keystore`
 * **Key Alias**: `my-key-alias`
 * **Store Password**: `_YwMpqh6ceNp`
 * **Key Password**: `_YwMpqh6ceNp`

@@ -151,7 +151,7 @@ android {
     }
     signingConfigs {
         release {
-            storeFile file('/Users/prudhvikchirunomula/Documents/Projects/schoolsgo-web/playstore_content/signing.keystore')
+            storeFile file('/Users/prudhvikchirunomula/Documents/Projects/schoolsgo-web/app_configs/epsilondiary/playstore/epsilondiary.keystore')
             storePassword '_YwMpqh6ceNp'
             keyAlias 'my-key-alias'
             keyPassword '_YwMpqh6ceNp'
